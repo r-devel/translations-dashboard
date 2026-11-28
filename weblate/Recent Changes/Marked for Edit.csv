@@ -2244,11 +2244,6 @@ Catalan,methods (R files),invalid argument 'name': %s,221495,https://translate.r
 Catalan,methods (R files),%s dispatches internally;  methods can be defined, but the generic function is implicit, and cannot be changed.,221496,https://translate.rx.studio/translate/r-project/methods-r/ca/?checksum=ce86c36cab6a2510
 Catalan,methods (R files),if the 'def' argument is supplied, it must be a function that calls standardGeneric("%s") or is the default,221497,https://translate.rx.studio/translate/r-project/methods-r/ca/?checksum=e2db3268650ab118
 Catalan,methods (R files),must supply a function skeleton for %s, explicitly or via an existing function,221498,https://translate.rx.studio/translate/r-project/methods-r/ca/?checksum=fa00927861f0351d
-Catalan,methods (R files),Creating a generic function for %s from %s in %s
-    (from the saved implicit definition),221499,https://translate.rx.studio/translate/r-project/methods-r/ca/?checksum=df0b49c43e5a6990
-Catalan,methods (R files),Creating a new generic function for %s in %s,221500,https://translate.rx.studio/translate/r-project/methods-r/ca/?checksum=3ceeeb70277fe104
-Catalan,methods (R files),no generic version of %s on package %s is allowed;
-   a new generic will be assigned for %s,221501,https://translate.rx.studio/translate/r-project/methods-r/ca/?checksum=17bd3fa0b66b34e9
 Catalan,methods (R files),fdef appears to be a generic function, but with generic name %s instead of %s,221502,https://translate.rx.studio/translate/r-project/methods-r/ca/?checksum=796fc0076f1a813e
 Catalan,methods (R files),generic function %s not found for removal,221503,https://translate.rx.studio/translate/r-project/methods-r/ca/?checksum=37ae315099e287b9
 Catalan,methods (R files),a function for argument 'f' must be a generic function,221504,https://translate.rx.studio/translate/r-project/methods-r/ca/?checksum=c0e248b28d6e1685
@@ -2256,8 +2251,6 @@ Catalan,methods (R files),the environment %s is locked; cannot assign methods fo
 Catalan,methods (R files),the 'where' environment (%s) is a locked namespace; cannot assign methods there,221506,https://translate.rx.studio/translate/r-project/methods-r/ca/?checksum=150884cb34163bf8
 Catalan,methods (R files),Copying the generic function %s to environment %s, because the previous version was in a sealed namespace (%s),221507,https://translate.rx.studio/translate/r-project/methods-r/ca/?checksum=dc29439cf9c22f3c
 Catalan,methods (R files),no existing definition for function %s,221508,https://translate.rx.studio/translate/r-project/methods-r/ca/?checksum=54794b4b2a071622
-Catalan,methods (R files),Creating a generic function from function %s in %s,221509,https://translate.rx.studio/translate/r-project/methods-r/ca/?checksum=c3779bf5ef0e0b64
-Catalan,methods (R files),Creating a generic function for %s from package %s in %s,221510,https://translate.rx.studio/translate/r-project/methods-r/ca/?checksum=92078eceef7f4933
 Catalan,methods (R files),the method for function %s and signature %s is sealed and cannot be re-defined,221511,https://translate.rx.studio/translate/r-project/methods-r/ca/?checksum=a9d24416bf6b9068
 Catalan,methods (R files),For function %s, signature %s: argument in method definition changed from (%s) to (%s),221512,https://translate.rx.studio/translate/r-project/methods-r/ca/?checksum=0522b2ce4e73e5fc
 Catalan,methods (R files),primitive functions cannot be methods; they must be enclosed in a regular function,221513,https://translate.rx.studio/translate/r-project/methods-r/ca/?checksum=eff5b2fda7fbc7a9
@@ -2595,7 +2588,6 @@ Catalan,methods (R files),none of the objects in the source code could be found:
 Catalan,methods (R files),objects found in multiple packages: using %s and ignoring %s,221842,https://translate.rx.studio/translate/r-project/methods-r/ca/?checksum=d4449582b51a98e0
 Catalan,methods (R files),package %s is not attached and no namespace found for it,221843,https://translate.rx.studio/translate/r-project/methods-r/ca/?checksum=d01fcfb833f74fdd
 Catalan,methods (R files),invalid 'source' argument: expected file names or a connection but got an object of class %s,221844,https://translate.rx.studio/translate/r-project/methods-r/ca/?checksum=caa5ff87b7a020ef
-Catalan,methods (R files),cannot find an environment corresponding to package name '%s",221845,https://translate.rx.studio/translate/r-project/methods-r/ca/?checksum=e25879099476b8ac
 Catalan,methods (R files),supplied package, %s, differs from package inferred from source, %s,221846,https://translate.rx.studio/translate/r-project/methods-r/ca/?checksum=e9d3ffbb66ae9c66
 Catalan,methods (R files),Non-function objects are not currently inserted (not traceable): %s,221849,https://translate.rx.studio/translate/r-project/methods-r/ca/?checksum=0e86120989ee46f9
 Catalan,methods (R files),New functions are not currently inserted (not untraceable): %s,221850,https://translate.rx.studio/translate/r-project/methods-r/ca/?checksum=fd3f0ce2f9c1c63e
@@ -3206,7 +3198,6 @@ Catalan,stats (R files),invalid formula %s: extraneous call to `%s` is deprecate
 Catalan,stats (R files),invalid formula %s,222977,https://translate.rx.studio/translate/r-project/stats-r/ca/?checksum=3e535ffd7344440a
 Catalan,stats (R files),no terms component nor attribute,222978,https://translate.rx.studio/translate/r-project/stats-r/ca/?checksum=fce8d6e691d69378
 Catalan,stats (R files),Unparseable 'response' "%s"; use is deprecated.  Use as.name(.) or `..`!,222981,https://translate.rx.studio/translate/r-project/stats-r/ca/?checksum=4e240222a78a175a
-Catalan,stats (R files),'termobj' must be a object of class %s,222982,https://translate.rx.studio/translate/r-project/stats-r/ca/?checksum=99a9eef9fe07bdf5
 Catalan,stats (R files),variable '%s' was fitted with type "%s" but type "%s" was supplied,222983,https://translate.rx.studio/translate/r-project/stats-r/ca/?checksum=04745499f4b08ee2
 Catalan,stats (R files),variables %s were specified with different types from the fit,222984,https://translate.rx.studio/translate/r-project/stats-r/ca/?checksum=f9d36ea79424e28b
 Catalan,stats (R files),'data' must be a data.frame, not a matrix or an array,222985,https://translate.rx.studio/translate/r-project/stats-r/ca/?checksum=9c3f3cdc17e65306
@@ -3218,7 +3209,6 @@ Catalan,stats (R files),'offset' must be numeric,222990,https://translate.rx.stu
 Catalan,stats (R files),model frame and formula mismatch in model.matrix(),222991,https://translate.rx.studio/translate/r-project/stats-r/ca/?checksum=a0ec272904121049
 Catalan,stats (R files),non-list contrasts argument ignored,222992,https://translate.rx.studio/translate/r-project/stats-r/ca/?checksum=6f3394550bd642d9
 Catalan,stats (R files),'contrasts.arg' argument must be named,222993,https://translate.rx.studio/translate/r-project/stats-r/ca/?checksum=f20b1a7c460f7a09
-Catalan,stats (R files),variable '%s' is absent, its contrast will be ignored,222994,https://translate.rx.studio/translate/r-project/stats-r/ca/?checksum=2150bb427bfd272a
 Catalan,stats (R files),using type = "numeric" with a factor response will be ignored,222995,https://translate.rx.studio/translate/r-project/stats-r/ca/?checksum=744126c72f2196af
 Catalan,stats (R files),invalid response type,222996,https://translate.rx.studio/translate/r-project/stats-r/ca/?checksum=f90612b7443f55b7
 Catalan,stats (R files),invalid 'data' argument,222997,https://translate.rx.studio/translate/r-project/stats-r/ca/?checksum=8f355f4090aa7aff
@@ -11052,7 +11042,6 @@ Portuguese (Brazil),methods (R files),the editing in trace() can only change the
 Portuguese (Brazil),methods (R files),assigning over the binding of symbol %s in environment/package %s,88074,https://translate.rx.studio/translate/r-project/methods-r/pt_BR/?checksum=a2b877c93347d6d6
 Portuguese (Brazil),methods (R files),setting a method over the binding of symbol %s in environment/package %s,88075,https://translate.rx.studio/translate/r-project/methods-r/pt_BR/?checksum=2223e25686b12ed9
 Portuguese (Brazil),methods (R files),invalid 'source' argument: expected file names or a connection but got an object of class %s,88080,https://translate.rx.studio/translate/r-project/methods-r/pt_BR/?checksum=caa5ff87b7a020ef
-Portuguese (Brazil),methods (R files),cannot find an environment corresponding to package name '%s",88081,https://translate.rx.studio/translate/r-project/methods-r/pt_BR/?checksum=e25879099476b8ac
 Portuguese (Brazil),methods (R files),cannot insert these (not found in source): %s,88083,https://translate.rx.studio/translate/r-project/methods-r/pt_BR/?checksum=a8861608816fe996
 Portuguese (Brazil),methods (R files),cannot insert methods for these functions (methods table not found in source): %s,88084,https://translate.rx.studio/translate/r-project/methods-r/pt_BR/?checksum=0b4a219729d0d19c
 Portuguese (Brazil),methods (R files),%s() is not a generic function in the target environment -- methods will not be inserted,88088,https://translate.rx.studio/translate/r-project/methods-r/pt_BR/?checksum=6ab8511c0403935f
@@ -11977,11 +11966,9 @@ Turkish,stats (R files),non-factors ignored: %s,102360,https://translate.rx.stud
 Turkish,stats (R files),invalid formula: %s,102363,https://translate.rx.studio/translate/r-project/stats-r/tr/?checksum=b486ea2f2c3dd1fd
 Turkish,stats (R files),invalid formula %s: not a call,102364,https://translate.rx.studio/translate/r-project/stats-r/tr/?checksum=f653971fce52d8ea
 Turkish,stats (R files),invalid formula %s,102367,https://translate.rx.studio/translate/r-project/stats-r/tr/?checksum=3e535ffd7344440a
-Turkish,stats (R files),'termobj' must be a object of class %s,102373,https://translate.rx.studio/translate/r-project/stats-r/tr/?checksum=99a9eef9fe07bdf5
 Turkish,stats (R files),'data' must be a data.frame, environment, or list,102377,https://translate.rx.studio/translate/r-project/stats-r/tr/?checksum=e0b87357bfddd03b
 Turkish,stats (R files),non-list contrasts argument ignored,102381,https://translate.rx.studio/translate/r-project/stats-r/tr/?checksum=6f3394550bd642d9
 Turkish,stats (R files),'contrasts.arg' argument must be named,102382,https://translate.rx.studio/translate/r-project/stats-r/tr/?checksum=f20b1a7c460f7a09
-Turkish,stats (R files),variable '%s' is absent, its contrast will be ignored,102383,https://translate.rx.studio/translate/r-project/stats-r/tr/?checksum=2150bb427bfd272a
 Turkish,stats (R files),invalid 'extendInt'; please report,102395,https://translate.rx.studio/translate/r-project/stats-r/tr/?checksum=f0e0e27b0d9d90dd
 Turkish,stats (R files),no sign change found in %d iterations,102396,https://translate.rx.studio/translate/r-project/stats-r/tr/?checksum=ac31f2eaeaa63cf0
 Turkish,stats (R files),'control' argument must be a named list,102400,https://translate.rx.studio/translate/r-project/stats-r/tr/?checksum=b382640268350a32
