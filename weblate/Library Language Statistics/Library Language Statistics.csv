@@ -179,7 +179,7 @@
 "178",28,"grDevices (C files)","C","Pangasinan",213,0,213,0
 "179",29,"grDevices (C files)","C","Albanian",213,0,213,0
 "180",30,"grDevices (C files)","C","Urdu",213,0,213,0
-"181",1,"grDevices (R files)","R","English",175,175,0,0
+"181",1,"grDevices (R files)","R","English",178,178,0,0
 "182",2,"grDevices (R files)","R","Danish",174,92,40,42
 "183",3,"grDevices (R files)","R","German",174,166,4,4
 "184",4,"grDevices (R files)","R","English (United Kingdom)",174,167,3,4
@@ -190,7 +190,7 @@
 "189",9,"grDevices (R files)","R","Lithuanian",174,132,25,17
 "190",10,"grDevices (R files)","R","Polish",174,167,3,4
 "191",11,"grDevices (R files)","R","Portuguese (Brazil)",174,155,3,16
-"192",12,"grDevices (R files)","R","Russian",174,166,4,4
+"192",12,"grDevices (R files)","R","Russian",177,169,4,4
 "193",13,"grDevices (R files)","R","Chinese (Simplified Han script)",174,113,39,22
 "194",14,"grDevices (R files)","R","Chinese (Traditional Han script)",174,121,34,19
 "195",15,"grDevices (R files)","R","Arabic",174,167,3,4
@@ -359,7 +359,7 @@
 "358",28,"methods (C files)","C","Pangasinan",30,0,30,0
 "359",29,"methods (C files)","C","Albanian",30,0,30,0
 "360",30,"methods (C files)","C","Urdu",30,0,30,0
-"361",1,"methods (R files)","R","English",401,401,0,0
+"361",1,"methods (R files)","R","English",407,407,0,0
 "362",2,"methods (R files)","R","Danish",395,5,368,22
 "363",3,"methods (R files)","R","German",395,395,0,0
 "364",4,"methods (R files)","R","French",395,395,0,0
@@ -369,7 +369,7 @@
 "368",8,"methods (R files)","R","Lithuanian",395,386,5,4
 "369",9,"methods (R files)","R","Polish",395,392,0,3
 "370",10,"methods (R files)","R","Portuguese (Brazil)",395,118,138,139
-"371",11,"methods (R files)","R","Russian",395,389,4,2
+"371",11,"methods (R files)","R","Russian",401,395,4,2
 "372",12,"methods (R files)","R","Chinese (Simplified Han script)",395,375,9,11
 "373",13,"methods (R files)","R","Chinese (Traditional Han script)",395,378,7,10
 "374",14,"methods (R files)","R","Arabic",395,5,390,0
@@ -539,7 +539,7 @@
 "538",28,"stats (C files)","C","Pangasinan",213,0,213,0
 "539",29,"stats (C files)","C","Albanian",213,0,213,0
 "540",30,"stats (C files)","C","Urdu",213,0,213,0
-"541",1,"stats (R files)","R","English",841,841,0,0
+"541",1,"stats (R files)","R","English",846,846,0,0
 "542",2,"stats (R files)","R","Danish",832,44,754,34
 "543",3,"stats (R files)","R","German",832,795,15,22
 "544",4,"stats (R files)","R","French",832,832,0,0
@@ -549,7 +549,7 @@
 "548",8,"stats (R files)","R","Lithuanian",832,757,34,41
 "549",9,"stats (R files)","R","Polish",832,802,15,15
 "550",10,"stats (R files)","R","Portuguese (Brazil)",832,791,16,25
-"551",11,"stats (R files)","R","Russian",832,788,21,23
+"551",11,"stats (R files)","R","Russian",837,792,22,23
 "552",12,"stats (R files)","R","Turkish",832,325,364,143
 "553",13,"stats (R files)","R","Chinese (Simplified Han script)",832,689,58,85
 "554",14,"stats (R files)","R","Chinese (Traditional Han script)",832,735,37,60
@@ -689,7 +689,7 @@
 "688",28,"tools (C files)","C","Pangasinan",42,0,42,0
 "689",29,"tools (C files)","C","Albanian",42,0,42,0
 "690",30,"tools (C files)","C","Urdu",42,0,42,0
-"691",1,"tools (R files)","R","English",455,455,0,0
+"691",1,"tools (R files)","R","English",463,463,0,0
 "692",2,"tools (R files)","R","Danish",455,42,381,32
 "693",3,"tools (R files)","R","German",455,432,11,12
 "694",4,"tools (R files)","R","French",455,455,0,0
@@ -699,7 +699,7 @@
 "698",8,"tools (R files)","R","Lithuanian",455,372,35,48
 "699",9,"tools (R files)","R","Polish",455,428,13,14
 "700",10,"tools (R files)","R","Portuguese (Brazil)",455,398,15,42
-"701",11,"tools (R files)","R","Russian",455,413,19,23
+"701",11,"tools (R files)","R","Russian",463,420,20,23
 "702",12,"tools (R files)","R","Turkish",455,2,453,0
 "703",13,"tools (R files)","R","Chinese (Simplified Han script)",455,243,106,106
 "704",14,"tools (R files)","R","Chinese (Traditional Han script)",455,329,67,59
@@ -749,7 +749,7 @@
 "748",28,"utils (C files)","C","Albanian",59,0,59,0
 "749",29,"utils (C files)","C","Urdu",59,0,59,0
 "750",30,"utils (C files)","C","Chinese (Simplified Han script)",59,0,59,0
-"751",1,"utils (R files)","R","English",428,428,0,0
+"751",1,"utils (R files)","R","English",434,434,0,0
 "752",2,"utils (R files)","R","Danish",424,36,351,37
 "753",3,"utils (R files)","R","German",424,402,8,14
 "754",4,"utils (R files)","R","Persian",424,5,416,3
@@ -760,7 +760,7 @@
 "759",9,"utils (R files)","R","Lithuanian",424,375,19,30
 "760",10,"utils (R files)","R","Polish",424,398,10,16
 "761",11,"utils (R files)","R","Portuguese (Brazil)",424,403,8,13
-"762",12,"utils (R files)","R","Russian",424,397,12,15
+"762",12,"utils (R files)","R","Russian",430,402,13,15
 "763",13,"utils (R files)","R","Turkish",424,7,414,3
 "764",14,"utils (R files)","R","Chinese (Simplified Han script)",424,306,64,54
 "765",15,"utils (R files)","R","Chinese (Traditional Han script)",424,347,41,36
