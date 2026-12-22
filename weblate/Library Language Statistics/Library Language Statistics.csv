@@ -59,66 +59,66 @@
 "58",28,"The R Project for Statistical Computing","English","Dutch",179,2,177,0
 "59",29,"The R Project for Statistical Computing","English","Pangasinan",179,2,177,0
 "60",30,"The R Project for Statistical Computing","English","Czech",176,1,175,0
-"61",1,"base (R files)","R","English",587,587,0,0
-"62",2,"base (R files)","R","Danish",587,448,63,76
-"63",3,"base (R files)","R","German",587,574,4,9
-"64",4,"base (R files)","R","Persian",587,1,586,0
-"65",5,"base (R files)","R","French",587,587,0,0
-"66",6,"base (R files)","R","Italian",587,553,13,21
-"67",7,"base (R files)","R","Japanese",587,499,20,68
-"68",8,"base (R files)","R","Korean",587,369,172,46
-"69",9,"base (R files)","R","Lithuanian",587,517,37,33
-"70",10,"base (R files)","R","Norwegian Nynorsk",587,347,81,159
-"71",11,"base (R files)","R","Polish",587,575,3,9
-"72",12,"base (R files)","R","Portuguese (Brazil)",587,565,6,16
-"73",13,"base (R files)","R","Russian",587,548,24,15
-"74",14,"base (R files)","R","Turkish",587,124,434,29
-"75",15,"base (R files)","R","Chinese (Simplified Han script)",587,483,51,53
-"76",16,"base (R files)","R","Chinese (Traditional Han script)",587,484,51,52
-"77",17,"base (R files)","R","Hungarian",587,324,235,28
-"78",18,"base (R files)","R","Arabic",587,578,5,4
-"79",19,"base (R files)","R","Albanian",587,30,550,7
-"80",20,"base (R files)","R","Spanish",587,550,20,17
-"81",21,"base (R files)","R","Indonesian",587,13,574,0
-"82",22,"base (R files)","R","Bengali",587,24,556,7
-"83",23,"base (R files)","R","Urdu",587,1,586,0
-"84",24,"base (R files)","R","Dutch",587,1,586,0
-"85",25,"base (R files)","R","Hindi",587,28,553,6
-"86",26,"base (R files)","R","Nepali",587,9,575,3
-"87",27,"base (R files)","R","Catalan",587,569,6,12
-"88",28,"base (R files)","R","English (United Kingdom)",587,568,5,14
+"61",1,"base (R files)","R","English",592,592,0,0
+"62",2,"base (R files)","R","Danish",592,448,67,77
+"63",3,"base (R files)","R","German",592,574,8,10
+"64",4,"base (R files)","R","Persian",592,1,591,0
+"65",5,"base (R files)","R","French",592,587,4,1
+"66",6,"base (R files)","R","Italian",592,553,17,22
+"67",7,"base (R files)","R","Japanese",592,499,24,69
+"68",8,"base (R files)","R","Korean",592,369,176,47
+"69",9,"base (R files)","R","Lithuanian",592,517,41,34
+"70",10,"base (R files)","R","Norwegian Nynorsk",592,347,85,160
+"71",11,"base (R files)","R","Polish",592,575,7,10
+"72",12,"base (R files)","R","Portuguese (Brazil)",592,565,10,17
+"73",13,"base (R files)","R","Russian",592,548,28,16
+"74",14,"base (R files)","R","Turkish",592,124,438,30
+"75",15,"base (R files)","R","Chinese (Simplified Han script)",592,483,55,54
+"76",16,"base (R files)","R","Chinese (Traditional Han script)",592,484,55,53
+"77",17,"base (R files)","R","Hungarian",592,324,240,28
+"78",18,"base (R files)","R","Arabic",592,578,9,5
+"79",19,"base (R files)","R","Albanian",592,30,555,7
+"80",20,"base (R files)","R","Spanish",592,550,24,18
+"81",21,"base (R files)","R","Indonesian",592,13,579,0
+"82",22,"base (R files)","R","Bengali",592,24,561,7
+"83",23,"base (R files)","R","Urdu",592,1,591,0
+"84",24,"base (R files)","R","Dutch",592,1,591,0
+"85",25,"base (R files)","R","Hindi",592,28,558,6
+"86",26,"base (R files)","R","Nepali",592,9,580,3
+"87",27,"base (R files)","R","Catalan",592,569,10,13
+"88",28,"base (R files)","R","English (United Kingdom)",592,568,9,15
 "89",29,"base (R files)","R","Czech",587,0,587,0
 "90",30,"base (R files)","R","Pangasinan",587,0,587,0
-"91",1,"base (C files)","C","English",1754,1754,0,0
-"92",2,"base (C files)","C","Danish",1738,484,1077,177
-"93",3,"base (C files)","C","German",1741,1719,6,16
-"94",4,"base (C files)","C","Spanish",1738,1685,21,32
-"95",5,"base (C files)","C","Persian",1738,3,1735,0
-"96",6,"base (C files)","C","French",1738,1738,0,0
-"97",7,"base (C files)","C","Italian",1738,1572,32,134
-"98",8,"base (C files)","C","Japanese",1738,1341,132,265
-"99",9,"base (C files)","C","Korean",1738,1167,361,210
-"100",10,"base (C files)","C","Lithuanian",1738,1466,84,188
-"101",11,"base (C files)","C","Norwegian Nynorsk",1738,1087,191,460
-"102",12,"base (C files)","C","Polish",1738,1687,12,39
-"103",13,"base (C files)","C","Portuguese (Brazil)",1738,1416,33,289
-"104",14,"base (C files)","C","Russian",1738,1677,13,48
-"105",15,"base (C files)","C","Turkish",1738,1088,198,452
-"106",16,"base (C files)","C","Chinese (Simplified Han script)",1738,1388,118,232
-"107",17,"base (C files)","C","Chinese (Traditional Han script)",1738,1399,108,231
-"108",18,"base (C files)","C","Arabic",1738,1724,4,10
-"109",19,"base (C files)","C","Albanian",1738,0,1620,118
-"110",20,"base (C files)","C","English (United Kingdom)",1738,1631,42,65
-"111",21,"base (C files)","C","Hindi",1738,51,1463,224
-"112",22,"base (C files)","C","Nepali",1738,8,1429,301
-"113",23,"base (C files)","C","Catalan",1738,306,23,1409
-"114",24,"base (C files)","C","Dutch",1738,86,1646,6
-"115",25,"base (C files)","C","Hungarian",1738,14,1715,9
-"116",26,"base (C files)","C","Indonesian",1738,24,1710,4
-"117",27,"base (C files)","C","Bengali",1738,0,1738,0
-"118",28,"base (C files)","C","Czech",1738,0,1738,0
-"119",29,"base (C files)","C","Pangasinan",1738,0,1738,0
-"120",30,"base (C files)","C","Urdu",1738,0,1738,0
+"91",1,"base (C files)","C","English",1735,1735,0,0
+"92",2,"base (C files)","C","Danish",1735,484,1063,188
+"93",3,"base (C files)","C","German",1735,1682,15,38
+"94",4,"base (C files)","C","Spanish",1735,1649,30,56
+"95",5,"base (C files)","C","Persian",1735,3,1732,0
+"96",6,"base (C files)","C","French",1735,1702,9,24
+"97",7,"base (C files)","C","Italian",1735,1537,41,157
+"98",8,"base (C files)","C","Japanese",1735,1306,147,282
+"99",9,"base (C files)","C","Korean",1735,1134,374,227
+"100",10,"base (C files)","C","Lithuanian",1735,1431,93,211
+"101",11,"base (C files)","C","Norwegian Nynorsk",1735,1053,206,476
+"102",12,"base (C files)","C","Polish",1735,1652,21,62
+"103",13,"base (C files)","C","Portuguese (Brazil)",1735,1382,42,311
+"104",14,"base (C files)","C","Russian",1735,1642,22,71
+"105",15,"base (C files)","C","Turkish",1735,1054,213,468
+"106",16,"base (C files)","C","Chinese (Simplified Han script)",1735,1353,133,249
+"107",17,"base (C files)","C","Chinese (Traditional Han script)",1735,1364,117,254
+"108",18,"base (C files)","C","Arabic",1735,1688,13,34
+"109",19,"base (C files)","C","Albanian",1735,0,1614,121
+"110",20,"base (C files)","C","English (United Kingdom)",1735,1596,51,88
+"111",21,"base (C files)","C","Hindi",1735,51,1455,229
+"112",22,"base (C files)","C","Nepali",1735,8,1426,301
+"113",23,"base (C files)","C","Catalan",1735,306,32,1397
+"114",24,"base (C files)","C","Dutch",1735,86,1636,13
+"115",25,"base (C files)","C","Hungarian",1735,14,1710,11
+"116",26,"base (C files)","C","Indonesian",1735,24,1704,7
+"117",27,"base (C files)","C","Bengali",1702,0,1702,0
+"118",28,"base (C files)","C","Czech",1702,0,1702,0
+"119",29,"base (C files)","C","Pangasinan",1702,0,1702,0
+"120",30,"base (C files)","C","Urdu",1702,0,1702,0
 "121",1,"compiler","English","English",38,38,0,0
 "122",2,"compiler","English","Danish",38,30,5,3
 "123",3,"compiler","English","German",38,38,0,0
@@ -179,25 +179,25 @@
 "178",28,"grDevices (C files)","C","Pangasinan",213,0,213,0
 "179",29,"grDevices (C files)","C","Albanian",213,0,213,0
 "180",30,"grDevices (C files)","C","Urdu",213,0,213,0
-"181",1,"grDevices (R files)","R","English",178,178,0,0
-"182",2,"grDevices (R files)","R","Danish",174,92,40,42
-"183",3,"grDevices (R files)","R","German",174,166,4,4
-"184",4,"grDevices (R files)","R","English (United Kingdom)",174,167,3,4
-"185",5,"grDevices (R files)","R","French",174,174,0,0
-"186",6,"grDevices (R files)","R","Italian",174,139,22,13
-"187",7,"grDevices (R files)","R","Japanese",174,121,34,19
-"188",8,"grDevices (R files)","R","Korean",174,113,44,17
-"189",9,"grDevices (R files)","R","Lithuanian",174,132,25,17
-"190",10,"grDevices (R files)","R","Polish",174,167,3,4
-"191",11,"grDevices (R files)","R","Portuguese (Brazil)",174,155,3,16
-"192",12,"grDevices (R files)","R","Russian",177,169,4,4
-"193",13,"grDevices (R files)","R","Chinese (Simplified Han script)",174,113,39,22
-"194",14,"grDevices (R files)","R","Chinese (Traditional Han script)",174,121,34,19
-"195",15,"grDevices (R files)","R","Arabic",174,167,3,4
-"196",16,"grDevices (R files)","R","Spanish",174,173,0,1
-"197",17,"grDevices (R files)","R","Hindi",174,2,172,0
-"198",18,"grDevices (R files)","R","Catalan",174,10,7,157
-"199",19,"grDevices (R files)","R","Indonesian",174,18,155,1
+"181",1,"grDevices (R files)","R","English",176,176,0,0
+"182",2,"grDevices (R files)","R","Danish",176,92,42,42
+"183",3,"grDevices (R files)","R","German",176,166,5,5
+"184",4,"grDevices (R files)","R","English (United Kingdom)",176,167,4,5
+"185",5,"grDevices (R files)","R","French",176,174,1,1
+"186",6,"grDevices (R files)","R","Italian",176,139,23,14
+"187",7,"grDevices (R files)","R","Japanese",176,121,36,19
+"188",8,"grDevices (R files)","R","Korean",176,113,46,17
+"189",9,"grDevices (R files)","R","Lithuanian",176,132,27,17
+"190",10,"grDevices (R files)","R","Polish",176,167,4,5
+"191",11,"grDevices (R files)","R","Portuguese (Brazil)",176,155,4,17
+"192",12,"grDevices (R files)","R","Russian",176,166,5,5
+"193",13,"grDevices (R files)","R","Chinese (Simplified Han script)",176,113,41,22
+"194",14,"grDevices (R files)","R","Chinese (Traditional Han script)",176,121,36,19
+"195",15,"grDevices (R files)","R","Arabic",176,167,4,5
+"196",16,"grDevices (R files)","R","Spanish",176,173,1,2
+"197",17,"grDevices (R files)","R","Hindi",176,2,174,0
+"198",18,"grDevices (R files)","R","Catalan",176,10,8,158
+"199",19,"grDevices (R files)","R","Indonesian",176,18,157,1
 "200",20,"grDevices (R files)","R","Turkish",174,0,174,0
 "201",21,"grDevices (R files)","R","Bengali",174,0,174,0
 "202",22,"grDevices (R files)","R","Czech",174,0,174,0
@@ -239,26 +239,26 @@
 "238",28,"graphics (C files)","C","Pangasinan",130,0,130,0
 "239",29,"graphics (C files)","C","Albanian",130,0,130,0
 "240",30,"graphics (C files)","C","Urdu",130,0,130,0
-"241",1,"graphics (R files)","R","English",158,158,0,0
-"242",2,"graphics (R files)","R","Danish",158,16,138,4
-"243",3,"graphics (R files)","R","German",158,154,3,1
-"244",4,"graphics (R files)","R","French",158,158,0,0
-"245",5,"graphics (R files)","R","Italian",158,153,4,1
-"246",6,"graphics (R files)","R","Japanese",158,142,10,6
-"247",7,"graphics (R files)","R","Korean",158,130,22,6
-"248",8,"graphics (R files)","R","Lithuanian",158,149,5,4
-"249",9,"graphics (R files)","R","Polish",158,154,3,1
-"250",10,"graphics (R files)","R","Portuguese (Brazil)",158,148,5,5
-"251",11,"graphics (R files)","R","Russian",158,154,3,1
-"252",12,"graphics (R files)","R","Chinese (Simplified Han script)",158,137,11,10
-"253",13,"graphics (R files)","R","Chinese (Traditional Han script)",158,145,7,6
-"254",14,"graphics (R files)","R","Arabic",158,15,143,0
-"255",15,"graphics (R files)","R","Spanish",158,114,43,1
-"256",16,"graphics (R files)","R","Hindi",158,21,136,1
-"257",17,"graphics (R files)","R","Hungarian",158,2,156,0
-"258",18,"graphics (R files)","R","Catalan",158,154,3,1
-"259",19,"graphics (R files)","R","English (United Kingdom)",158,154,3,1
-"260",20,"graphics (R files)","R","Indonesian",158,3,155,0
+"241",1,"graphics (R files)","R","English",159,159,0,0
+"242",2,"graphics (R files)","R","Danish",159,16,139,4
+"243",3,"graphics (R files)","R","German",159,154,4,1
+"244",4,"graphics (R files)","R","French",159,158,1,0
+"245",5,"graphics (R files)","R","Italian",159,153,5,1
+"246",6,"graphics (R files)","R","Japanese",159,142,11,6
+"247",7,"graphics (R files)","R","Korean",159,130,23,6
+"248",8,"graphics (R files)","R","Lithuanian",159,149,6,4
+"249",9,"graphics (R files)","R","Polish",159,154,4,1
+"250",10,"graphics (R files)","R","Portuguese (Brazil)",159,148,6,5
+"251",11,"graphics (R files)","R","Russian",159,154,4,1
+"252",12,"graphics (R files)","R","Chinese (Simplified Han script)",159,137,12,10
+"253",13,"graphics (R files)","R","Chinese (Traditional Han script)",159,145,8,6
+"254",14,"graphics (R files)","R","Arabic",159,15,144,0
+"255",15,"graphics (R files)","R","Spanish",159,114,44,1
+"256",16,"graphics (R files)","R","Hindi",159,21,137,1
+"257",17,"graphics (R files)","R","Hungarian",159,2,157,0
+"258",18,"graphics (R files)","R","Catalan",159,154,4,1
+"259",19,"graphics (R files)","R","English (United Kingdom)",159,154,4,1
+"260",20,"graphics (R files)","R","Indonesian",159,3,156,0
 "261",21,"graphics (R files)","R","Turkish",158,0,158,0
 "262",22,"graphics (R files)","R","Bengali",158,0,158,0
 "263",23,"graphics (R files)","R","Czech",158,0,158,0
@@ -299,23 +299,23 @@
 "298",28,"grid (C files)","C","Pangasinan",44,0,44,0
 "299",29,"grid (C files)","C","Albanian",44,0,44,0
 "300",30,"grid (C files)","C","Urdu",44,0,44,0
-"301",1,"grid (R files)","R","English",190,190,0,0
-"302",2,"grid (R files)","R","Danish",190,8,113,69
-"303",3,"grid (R files)","R","German",190,187,0,3
-"304",4,"grid (R files)","R","French",190,190,0,0
-"305",5,"grid (R files)","R","Italian",190,179,4,7
-"306",6,"grid (R files)","R","Japanese",190,146,19,25
-"307",7,"grid (R files)","R","Korean",190,123,44,23
-"308",8,"grid (R files)","R","Lithuanian",190,157,13,20
-"309",9,"grid (R files)","R","Polish",190,190,0,0
-"310",10,"grid (R files)","R","Portuguese (Brazil)",190,137,0,53
-"311",11,"grid (R files)","R","Russian",190,187,0,3
-"312",12,"grid (R files)","R","Chinese (Simplified Han script)",190,137,21,32
-"313",13,"grid (R files)","R","Chinese (Traditional Han script)",190,146,18,26
-"314",14,"grid (R files)","R","Arabic",190,190,0,0
-"315",15,"grid (R files)","R","Spanish",190,189,1,0
-"316",16,"grid (R files)","R","Catalan",190,3,0,187
-"317",17,"grid (R files)","R","English (United Kingdom)",190,189,0,1
+"301",1,"grid (R files)","R","English",191,191,0,0
+"302",2,"grid (R files)","R","Danish",191,8,114,69
+"303",3,"grid (R files)","R","German",191,187,1,3
+"304",4,"grid (R files)","R","French",191,190,1,0
+"305",5,"grid (R files)","R","Italian",191,179,5,7
+"306",6,"grid (R files)","R","Japanese",191,146,20,25
+"307",7,"grid (R files)","R","Korean",191,123,45,23
+"308",8,"grid (R files)","R","Lithuanian",191,157,14,20
+"309",9,"grid (R files)","R","Polish",191,190,1,0
+"310",10,"grid (R files)","R","Portuguese (Brazil)",191,137,1,53
+"311",11,"grid (R files)","R","Russian",191,187,1,3
+"312",12,"grid (R files)","R","Chinese (Simplified Han script)",191,137,22,32
+"313",13,"grid (R files)","R","Chinese (Traditional Han script)",191,146,19,26
+"314",14,"grid (R files)","R","Arabic",191,190,1,0
+"315",15,"grid (R files)","R","Spanish",191,189,2,0
+"316",16,"grid (R files)","R","Catalan",191,3,1,187
+"317",17,"grid (R files)","R","English (United Kingdom)",191,189,1,1
 "318",18,"grid (R files)","R","Turkish",190,0,190,0
 "319",19,"grid (R files)","R","Bengali",190,0,190,0
 "320",20,"grid (R files)","R","Czech",190,0,190,0
@@ -360,23 +360,23 @@
 "359",29,"methods (C files)","C","Albanian",30,0,30,0
 "360",30,"methods (C files)","C","Urdu",30,0,30,0
 "361",1,"methods (R files)","R","English",407,407,0,0
-"362",2,"methods (R files)","R","Danish",395,5,368,22
-"363",3,"methods (R files)","R","German",395,395,0,0
-"364",4,"methods (R files)","R","French",395,395,0,0
-"365",5,"methods (R files)","R","Italian",395,393,0,2
-"366",6,"methods (R files)","R","Japanese",395,367,12,16
-"367",7,"methods (R files)","R","Korean",395,281,107,7
-"368",8,"methods (R files)","R","Lithuanian",395,386,5,4
-"369",9,"methods (R files)","R","Polish",395,392,0,3
-"370",10,"methods (R files)","R","Portuguese (Brazil)",395,118,138,139
-"371",11,"methods (R files)","R","Russian",401,395,4,2
-"372",12,"methods (R files)","R","Chinese (Simplified Han script)",395,375,9,11
-"373",13,"methods (R files)","R","Chinese (Traditional Han script)",395,378,7,10
-"374",14,"methods (R files)","R","Arabic",395,5,390,0
-"375",15,"methods (R files)","R","Spanish",395,294,101,0
-"376",16,"methods (R files)","R","Hungarian",395,55,339,1
-"377",17,"methods (R files)","R","Catalan",395,19,0,376
-"378",18,"methods (R files)","R","English (United Kingdom)",395,394,0,1
+"362",2,"methods (R files)","R","Danish",401,5,372,24
+"363",3,"methods (R files)","R","German",401,395,1,5
+"364",4,"methods (R files)","R","French",401,395,1,5
+"365",5,"methods (R files)","R","Italian",401,393,1,7
+"366",6,"methods (R files)","R","Japanese",401,367,13,21
+"367",7,"methods (R files)","R","Korean",401,281,108,12
+"368",8,"methods (R files)","R","Lithuanian",401,386,6,9
+"369",9,"methods (R files)","R","Polish",401,392,1,8
+"370",10,"methods (R files)","R","Portuguese (Brazil)",401,118,139,144
+"371",11,"methods (R files)","R","Russian",401,389,5,7
+"372",12,"methods (R files)","R","Chinese (Simplified Han script)",401,375,10,16
+"373",13,"methods (R files)","R","Chinese (Traditional Han script)",401,378,8,15
+"374",14,"methods (R files)","R","Arabic",401,5,396,0
+"375",15,"methods (R files)","R","Spanish",401,294,102,5
+"376",16,"methods (R files)","R","Hungarian",401,55,342,4
+"377",17,"methods (R files)","R","Catalan",401,19,1,381
+"378",18,"methods (R files)","R","English (United Kingdom)",401,394,1,6
 "379",19,"methods (R files)","R","Turkish",395,0,395,0
 "380",20,"methods (R files)","R","Bengali",395,0,395,0
 "381",21,"methods (R files)","R","Czech",395,0,395,0
@@ -509,27 +509,27 @@
 "508",28,"splines (R files)","R","Pangasinan",27,0,27,0
 "509",29,"splines (R files)","R","Albanian",27,0,27,0
 "510",30,"splines (R files)","R","Urdu",27,0,27,0
-"511",1,"stats (C files)","C","English",215,215,0,0
-"512",2,"stats (C files)","C","Danish",213,59,125,29
-"513",3,"stats (C files)","C","German",213,207,0,6
-"514",4,"stats (C files)","C","French",213,213,0,0
-"515",5,"stats (C files)","C","Italian",213,203,2,8
-"516",6,"stats (C files)","C","Japanese",213,180,24,9
-"517",7,"stats (C files)","C","Korean",213,165,41,7
-"518",8,"stats (C files)","C","Lithuanian",213,200,4,9
-"519",9,"stats (C files)","C","Polish",213,212,1,0
-"520",10,"stats (C files)","C","Portuguese (Brazil)",213,185,20,8
-"521",11,"stats (C files)","C","Russian",213,208,0,5
-"522",12,"stats (C files)","C","Chinese (Simplified Han script)",213,173,31,9
-"523",13,"stats (C files)","C","Chinese (Traditional Han script)",213,188,17,8
-"524",14,"stats (C files)","C","Arabic",213,13,200,0
-"525",15,"stats (C files)","C","Spanish",213,209,4,0
-"526",16,"stats (C files)","C","Dutch",213,1,212,0
-"527",17,"stats (C files)","C","Hindi",213,2,211,0
-"528",18,"stats (C files)","C","Hungarian",213,1,212,0
-"529",19,"stats (C files)","C","Catalan",213,8,2,203
-"530",20,"stats (C files)","C","English (United Kingdom)",213,208,1,4
-"531",21,"stats (C files)","C","Indonesian",213,2,211,0
+"511",1,"stats (C files)","C","English",218,218,0,0
+"512",2,"stats (C files)","C","Danish",218,59,128,31
+"513",3,"stats (C files)","C","German",218,207,2,9
+"514",4,"stats (C files)","C","French",218,213,2,3
+"515",5,"stats (C files)","C","Italian",218,203,4,11
+"516",6,"stats (C files)","C","Japanese",218,180,27,11
+"517",7,"stats (C files)","C","Korean",218,165,44,9
+"518",8,"stats (C files)","C","Lithuanian",218,200,7,11
+"519",9,"stats (C files)","C","Polish",218,212,4,2
+"520",10,"stats (C files)","C","Portuguese (Brazil)",218,185,22,11
+"521",11,"stats (C files)","C","Russian",218,208,2,8
+"522",12,"stats (C files)","C","Chinese (Simplified Han script)",218,173,34,11
+"523",13,"stats (C files)","C","Chinese (Traditional Han script)",218,188,20,10
+"524",14,"stats (C files)","C","Arabic",218,13,205,0
+"525",15,"stats (C files)","C","Spanish",218,209,7,2
+"526",16,"stats (C files)","C","Dutch",218,1,217,0
+"527",17,"stats (C files)","C","Hindi",218,2,216,0
+"528",18,"stats (C files)","C","Hungarian",218,1,217,0
+"529",19,"stats (C files)","C","Catalan",218,8,4,206
+"530",20,"stats (C files)","C","English (United Kingdom)",218,208,3,7
+"531",21,"stats (C files)","C","Indonesian",218,2,216,0
 "532",22,"stats (C files)","C","Turkish",213,0,213,0
 "533",23,"stats (C files)","C","Bengali",213,0,213,0
 "534",24,"stats (C files)","C","Czech",213,0,213,0
@@ -539,27 +539,27 @@
 "538",28,"stats (C files)","C","Pangasinan",213,0,213,0
 "539",29,"stats (C files)","C","Albanian",213,0,213,0
 "540",30,"stats (C files)","C","Urdu",213,0,213,0
-"541",1,"stats (R files)","R","English",846,846,0,0
-"542",2,"stats (R files)","R","Danish",832,44,754,34
-"543",3,"stats (R files)","R","German",832,795,15,22
-"544",4,"stats (R files)","R","French",832,832,0,0
-"545",5,"stats (R files)","R","Italian",832,776,26,30
-"546",6,"stats (R files)","R","Japanese",832,713,49,70
-"547",7,"stats (R files)","R","Korean",832,587,194,51
-"548",8,"stats (R files)","R","Lithuanian",832,757,34,41
-"549",9,"stats (R files)","R","Polish",832,802,15,15
-"550",10,"stats (R files)","R","Portuguese (Brazil)",832,791,16,25
-"551",11,"stats (R files)","R","Russian",837,792,22,23
-"552",12,"stats (R files)","R","Turkish",832,325,364,143
-"553",13,"stats (R files)","R","Chinese (Simplified Han script)",832,689,58,85
-"554",14,"stats (R files)","R","Chinese (Traditional Han script)",832,735,37,60
-"555",15,"stats (R files)","R","Arabic",832,826,3,3
-"556",16,"stats (R files)","R","Spanish",832,799,17,16
-"557",17,"stats (R files)","R","Hindi",832,9,792,31
-"558",18,"stats (R files)","R","Hungarian",832,9,819,4
-"559",19,"stats (R files)","R","Catalan",832,198,16,618
-"560",20,"stats (R files)","R","English (United Kingdom)",832,792,16,24
-"561",21,"stats (R files)","R","Czech",832,3,829,0
+"541",1,"stats (R files)","R","English",843,843,0,0
+"542",2,"stats (R files)","R","Danish",843,44,761,38
+"543",3,"stats (R files)","R","German",843,795,18,30
+"544",4,"stats (R files)","R","French",843,832,3,8
+"545",5,"stats (R files)","R","Italian",843,776,29,38
+"546",6,"stats (R files)","R","Japanese",843,713,52,78
+"547",7,"stats (R files)","R","Korean",843,587,197,59
+"548",8,"stats (R files)","R","Lithuanian",843,757,37,49
+"549",9,"stats (R files)","R","Polish",843,802,18,23
+"550",10,"stats (R files)","R","Portuguese (Brazil)",843,791,19,33
+"551",11,"stats (R files)","R","Russian",843,788,24,31
+"552",12,"stats (R files)","R","Turkish",843,325,368,150
+"553",13,"stats (R files)","R","Chinese (Simplified Han script)",843,689,61,93
+"554",14,"stats (R files)","R","Chinese (Traditional Han script)",843,735,40,68
+"555",15,"stats (R files)","R","Arabic",843,826,6,11
+"556",16,"stats (R files)","R","Spanish",843,799,20,24
+"557",17,"stats (R files)","R","Hindi",843,9,799,35
+"558",18,"stats (R files)","R","Hungarian",843,9,827,7
+"559",19,"stats (R files)","R","Catalan",843,198,19,626
+"560",20,"stats (R files)","R","English (United Kingdom)",843,792,19,32
+"561",21,"stats (R files)","R","Czech",843,3,840,0
 "562",22,"stats (R files)","R","Bengali",832,0,832,0
 "563",23,"stats (R files)","R","Persian",832,0,832,0
 "564",24,"stats (R files)","R","Indonesian",832,0,832,0
@@ -689,36 +689,36 @@
 "688",28,"tools (C files)","C","Pangasinan",42,0,42,0
 "689",29,"tools (C files)","C","Albanian",42,0,42,0
 "690",30,"tools (C files)","C","Urdu",42,0,42,0
-"691",1,"tools (R files)","R","English",463,463,0,0
-"692",2,"tools (R files)","R","Danish",455,42,381,32
-"693",3,"tools (R files)","R","German",455,432,11,12
-"694",4,"tools (R files)","R","French",455,455,0,0
-"695",5,"tools (R files)","R","Italian",455,393,18,44
-"696",6,"tools (R files)","R","Japanese",455,318,70,67
-"697",7,"tools (R files)","R","Korean",455,279,123,53
-"698",8,"tools (R files)","R","Lithuanian",455,372,35,48
-"699",9,"tools (R files)","R","Polish",455,428,13,14
-"700",10,"tools (R files)","R","Portuguese (Brazil)",455,398,15,42
-"701",11,"tools (R files)","R","Russian",463,420,20,23
-"702",12,"tools (R files)","R","Turkish",455,2,453,0
-"703",13,"tools (R files)","R","Chinese (Simplified Han script)",455,243,106,106
-"704",14,"tools (R files)","R","Chinese (Traditional Han script)",455,329,67,59
-"705",15,"tools (R files)","R","Arabic",455,438,15,2
-"706",16,"tools (R files)","R","Spanish",455,414,33,8
-"707",17,"tools (R files)","R","Hindi",455,0,454,1
-"708",18,"tools (R files)","R","Nepali",455,1,454,0
-"709",19,"tools (R files)","R","Hungarian",455,5,450,0
-"710",20,"tools (R files)","R","Catalan",455,101,18,336
-"711",21,"tools (R files)","R","English (United Kingdom)",455,418,15,22
-"712",22,"tools (R files)","R","Indonesian",455,2,453,0
-"713",23,"tools (R files)","R","Bengali",455,0,455,0
-"714",24,"tools (R files)","R","Czech",455,0,455,0
-"715",25,"tools (R files)","R","Persian",455,0,455,0
-"716",26,"tools (R files)","R","Dutch",455,0,455,0
-"717",27,"tools (R files)","R","Norwegian Nynorsk",455,0,455,0
-"718",28,"tools (R files)","R","Pangasinan",455,0,455,0
-"719",29,"tools (R files)","R","Albanian",455,0,455,0
-"720",30,"tools (R files)","R","Urdu",455,0,455,0
+"691",1,"tools (R files)","R","English",432,432,0,0
+"692",2,"tools (R files)","R","Danish",432,42,359,31
+"693",3,"tools (R files)","R","German",432,406,12,14
+"694",4,"tools (R files)","R","French",432,429,1,2
+"695",5,"tools (R files)","R","Italian",432,367,20,45
+"696",6,"tools (R files)","R","Japanese",432,292,72,68
+"697",7,"tools (R files)","R","Korean",432,253,125,54
+"698",8,"tools (R files)","R","Lithuanian",432,346,37,49
+"699",9,"tools (R files)","R","Polish",432,402,14,16
+"700",10,"tools (R files)","R","Portuguese (Brazil)",432,372,16,44
+"701",11,"tools (R files)","R","Russian",432,387,21,24
+"702",12,"tools (R files)","R","Turkish",432,2,430,0
+"703",13,"tools (R files)","R","Chinese (Simplified Han script)",432,237,95,100
+"704",14,"tools (R files)","R","Chinese (Traditional Han script)",432,303,69,60
+"705",15,"tools (R files)","R","Arabic",432,412,16,4
+"706",16,"tools (R files)","R","Spanish",432,388,34,10
+"707",17,"tools (R files)","R","Hindi",432,0,431,1
+"708",18,"tools (R files)","R","Nepali",432,1,431,0
+"709",19,"tools (R files)","R","Hungarian",432,5,427,0
+"710",20,"tools (R files)","R","Catalan",432,97,20,315
+"711",21,"tools (R files)","R","English (United Kingdom)",432,392,17,23
+"712",22,"tools (R files)","R","Indonesian",432,2,430,0
+"713",23,"tools (R files)","R","Bengali",429,0,429,0
+"714",24,"tools (R files)","R","Czech",429,0,429,0
+"715",25,"tools (R files)","R","Persian",429,0,429,0
+"716",26,"tools (R files)","R","Dutch",429,0,429,0
+"717",27,"tools (R files)","R","Norwegian Nynorsk",429,0,429,0
+"718",28,"tools (R files)","R","Pangasinan",429,0,429,0
+"719",29,"tools (R files)","R","Albanian",429,0,429,0
+"720",30,"tools (R files)","R","Urdu",429,0,429,0
 "721",1,"utils (C files)","C","English",59,59,0,0
 "722",2,"utils (C files)","C","German",59,59,0,0
 "723",3,"utils (C files)","C","French",59,59,0,0
@@ -750,30 +750,30 @@
 "749",29,"utils (C files)","C","Urdu",59,0,59,0
 "750",30,"utils (C files)","C","Chinese (Simplified Han script)",59,0,59,0
 "751",1,"utils (R files)","R","English",434,434,0,0
-"752",2,"utils (R files)","R","Danish",424,36,351,37
-"753",3,"utils (R files)","R","German",424,402,8,14
-"754",4,"utils (R files)","R","Persian",424,5,416,3
-"755",5,"utils (R files)","R","French",424,424,0,0
-"756",6,"utils (R files)","R","Italian",424,393,14,17
-"757",7,"utils (R files)","R","Japanese",424,330,58,36
-"758",8,"utils (R files)","R","Korean",424,297,92,35
-"759",9,"utils (R files)","R","Lithuanian",424,375,19,30
-"760",10,"utils (R files)","R","Polish",424,398,10,16
-"761",11,"utils (R files)","R","Portuguese (Brazil)",424,403,8,13
-"762",12,"utils (R files)","R","Russian",430,402,13,15
-"763",13,"utils (R files)","R","Turkish",424,7,414,3
-"764",14,"utils (R files)","R","Chinese (Simplified Han script)",424,306,64,54
-"765",15,"utils (R files)","R","Chinese (Traditional Han script)",424,347,41,36
-"766",16,"utils (R files)","R","Arabic",424,414,8,2
-"767",17,"utils (R files)","R","Spanish",424,397,15,12
-"768",18,"utils (R files)","R","Dutch",424,2,422,0
-"769",19,"utils (R files)","R","Hindi",424,1,423,0
-"770",20,"utils (R files)","R","Nepali",424,3,421,0
-"771",21,"utils (R files)","R","Hungarian",424,7,417,0
-"772",22,"utils (R files)","R","Catalan",424,20,14,390
-"773",23,"utils (R files)","R","English (United Kingdom)",424,396,14,14
-"774",24,"utils (R files)","R","Czech",424,1,423,0
-"775",25,"utils (R files)","R","Indonesian",424,1,423,0
+"752",2,"utils (R files)","R","Danish",428,36,355,37
+"753",3,"utils (R files)","R","German",428,402,11,15
+"754",4,"utils (R files)","R","Persian",428,5,420,3
+"755",5,"utils (R files)","R","French",428,424,3,1
+"756",6,"utils (R files)","R","Italian",428,393,17,18
+"757",7,"utils (R files)","R","Japanese",428,330,61,37
+"758",8,"utils (R files)","R","Korean",428,297,95,36
+"759",9,"utils (R files)","R","Lithuanian",428,375,22,31
+"760",10,"utils (R files)","R","Polish",428,398,13,17
+"761",11,"utils (R files)","R","Portuguese (Brazil)",428,403,11,14
+"762",12,"utils (R files)","R","Russian",428,397,15,16
+"763",13,"utils (R files)","R","Turkish",428,7,418,3
+"764",14,"utils (R files)","R","Chinese (Simplified Han script)",428,306,67,55
+"765",15,"utils (R files)","R","Chinese (Traditional Han script)",428,347,44,37
+"766",16,"utils (R files)","R","Arabic",428,414,11,3
+"767",17,"utils (R files)","R","Spanish",428,397,18,13
+"768",18,"utils (R files)","R","Dutch",428,2,426,0
+"769",19,"utils (R files)","R","Hindi",428,1,427,0
+"770",20,"utils (R files)","R","Nepali",428,3,425,0
+"771",21,"utils (R files)","R","Hungarian",428,7,421,0
+"772",22,"utils (R files)","R","Catalan",428,20,17,391
+"773",23,"utils (R files)","R","English (United Kingdom)",428,396,17,15
+"774",24,"utils (R files)","R","Czech",428,1,427,0
+"775",25,"utils (R files)","R","Indonesian",428,1,427,0
 "776",26,"utils (R files)","R","Bengali",424,0,424,0
 "777",27,"utils (R files)","R","Norwegian Nynorsk",424,0,424,0
 "778",28,"utils (R files)","R","Pangasinan",424,0,424,0
